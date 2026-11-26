@@ -21,7 +21,7 @@
 # based on Bartlett-type corrections.
 # \emph{Stat Med.}
 # \strong{30}(28): 3304-3312.
-# \url{https://doi.org/10.1002/sim.4350}
+# \doi{10.1002/sim.4350}
 # @seealso
 # \code{\link[=cima]{cima}}.
 # @examples
@@ -44,7 +44,7 @@ cima_bc <- function(y, se, alpha = 0.05) {
                    tau2h = tau2h, alpha = alpha, y = y, se = se),
     silent = FALSE
   )
-  if (class(res) == "try-error") {
+  if (inherits(res, "try-error")) {
     stop("Could not find a solution. Try another estimator.")
   }
   uci <- res$root
@@ -58,7 +58,7 @@ cima_bc <- function(y, se, alpha = 0.05) {
                    tau2h = tau2h, alpha = alpha, y = y, se = se),
     silent = FALSE
   )
-  if (class(res) == "try-error") {
+  if (inherits(res, "try-error")) {
     stop("Could not find a solution. Try another estimator.")
   }
   lci <- res$root

@@ -26,13 +26,13 @@
 #' ability in eating disorders.
 #' \emph{Psychol Med.}
 #' \strong{37}(8): 1075-1084.
-#' \url{https://doi.org/10.1017/S0033291707009877}
+#' \doi{10.1017/S0033291707009877}
 #' 
 #' Higgins, J. P. T, Thompson, S. G., Spiegelhalter, D. J. (2009).
 #' A re-evaluation of random-effects meta-analysis.
 #' \emph{J R Stat Soc Ser A Stat Soc.}
 #' \strong{172}(1): 137-159.
-#' \url{https://doi.org/10.1111/j.1467-985X.2008.00552.x}
+#' \doi{10.1111/j.1467-985X.2008.00552.x}
 NULL
 
 
@@ -62,13 +62,13 @@ NULL
 #' Treatment of fibromyalgia syndrome with antidepressants: a meta-analysis.
 #' \emph{JAMA.}
 #' \strong{301}(2): 198-209.
-#' \url{https://doi.org/10.1001/jama.2008.944}
+#' \doi{10.1001/jama.2008.944}
 #' 
 #' Riley, R. D., Higgins, J. P. T, and Deeks, J. J. (2011).
 #' Interpretation of random effects meta-analyses.
 #' \emph{BMJ.}
 #' \strong{342}: d549.
-#' \url{https://doi.org/10.1136/bmj.d549}
+#' \doi{10.1136/bmj.d549}
 NULL
 
 
@@ -96,7 +96,7 @@ NULL
 #' Interpretation of random effects meta-analyses.
 #' \emph{BMJ.}
 #' \strong{342}: d549.
-#' \url{https://doi.org/10.1136/bmj.d549}
+#' \doi{10.1136/bmj.d549}
 NULL
 
 
@@ -127,5 +127,86 @@ NULL
 #' of cardiovascular outcome.
 #' \emph{Hypertension.}
 #' \strong{45}(5): 907-913.
-#' \url{https://doi.org/10.1161/01.HYP.0000165020.14745.79}
+#' \doi{10.1161/01.HYP.0000165020.14745.79}
+NULL
+
+
+#' Chronic low back pain data
+#'
+#' Data from the systematic review of Rubinstein et al. (2019) of
+#' randomised controlled trials of spinal manipulative therapy for
+#' chronic low back pain. Each row is a comparison between spinal
+#' manipulative therapy (experimental group) and a recommended therapy
+#' (control group); some studies contribute more than one comparison.
+#' The outcome is pain intensity at one month on a 0-100 scale; lower
+#' values indicate less pain. The data can be converted to mean
+#' differences and their standard errors by \code{\link{convert_mean}}.
+#'
+#' \itemize{
+#'   \item \code{ID}: Comparison ID
+#'   \item \code{Source}: First author name and year of publication
+#'   \item \code{m1}: Estimated mean in the experimental group
+#'   \item \code{s1}: Standard deviation in the experimental group
+#'   \item \code{n1}: Number of observations in the experimental group
+#'   \item \code{m2}: Estimated mean in the control group
+#'   \item \code{s2}: Standard deviation in the control group
+#'   \item \code{n2}: Number of observations in the control group
+#' }
+#'
+#' @docType data
+#' @keywords datasets
+#' @name clbp
+#' @usage data(clbp)
+#' @format A data frame with 23 rows and 8 variables
+#' @references
+#' Rubinstein, S. M., de Zoete, A., van Middelkoop, M.,
+#' Assendelft, W. J. J., de Boer, M. R., and van Tulder, M. W. (2019).
+#' Benefits and harms of spinal manipulative therapy for
+#' the treatment of chronic low back pain: systematic review
+#' and meta-analysis of randomised controlled trials.
+#' \emph{BMJ.}
+#' \strong{364}: l689.
+#' \doi{10.1136/bmj.l689}
+NULL
+
+
+#' Nonalcoholic fatty liver disease data
+#'
+#' Data from the systematic review of Koutoukidis et al. (2019) of
+#' randomised controlled trials of weight loss interventions in
+#' adults with nonalcoholic fatty liver disease. Each row is a
+#' comparison between a more-intensive weight loss intervention
+#' (experimental group) and no or a lower-intensity weight loss
+#' intervention (control group); some studies contribute more than one
+#' comparison. The outcome is the change in body weight (kg) from
+#' baseline; negative values indicate weight loss. The data can be
+#' converted to mean differences and their
+#' standard errors by \code{\link{convert_mean}}.
+#'
+#' \itemize{
+#'   \item \code{ID}: Comparison ID
+#'   \item \code{Source}: First author name and year of publication
+#'   \item \code{m1}: Estimated mean in the experimental group
+#'   \item \code{s1}: Standard deviation in the experimental group
+#'   \item \code{n1}: Number of observations in the experimental group
+#'   \item \code{m2}: Estimated mean in the control group
+#'   \item \code{s2}: Standard deviation in the control group
+#'   \item \code{n2}: Number of observations in the control group
+#' }
+#'
+#' @docType data
+#' @keywords datasets
+#' @name nfld
+#' @usage data(nfld)
+#' @format A data frame with 25 rows and 8 variables
+#' @references
+#' Koutoukidis, D. A., Astbury, N. M., Tudor, K. E.,
+#' Morris, E., Henry, J. A., Noreik, M., Jebb, S. A., and
+#' Aveyard, P. (2019).
+#' Association of weight loss interventions with changes
+#' in biomarkers of nonalcoholic fatty liver disease:
+#' a systematic review and meta-analysis.
+#' \emph{JAMA Intern Med.}
+#' \strong{179}(9): 1262-1271.
+#' \doi{10.1001/jamainternmed.2019.2248}
 NULL

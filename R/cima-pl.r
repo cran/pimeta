@@ -20,7 +20,7 @@
 # A likelihood approach to meta-analysis with random effects.
 # \emph{Stat Med.}
 # \strong{15}(6): 619-629.
-# \url{https://doi.org/10.1002/(SICI)1097-0258(19960330)15:6<619::AID-SIM188>3.0.CO;2-A}.
+# \doi{10.1002/(SICI)1097-0258(19960330)15:6<619::AID-SIM188>3.0.CO;2-A}.
 # @seealso
 # \code{\link[=cima]{cima}}.
 # @examples
@@ -43,7 +43,7 @@ cima_pl <- function(y, se, alpha = 0.05) {
                    tau2h = tau2h, alpha = alpha, y = y, se = se),
     silent = FALSE
   )
-  if (class(res) == "try-error") {
+  if (inherits(res, "try-error")) {
     stop("Could not find a solution. Try another estimator.")
   }
   uci <- res$root
@@ -57,7 +57,7 @@ cima_pl <- function(y, se, alpha = 0.05) {
                    tau2h = tau2h, alpha = alpha, y = y, se = se),
     silent = FALSE
   )
-  if (class(res) == "try-error") {
+  if (inherits(res, "try-error")) {
     stop("Could not find a solution. Try another estimator.")
   }
   lci <- res$root

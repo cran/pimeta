@@ -4,7 +4,9 @@
 \name{pain}
 \alias{pain}
 \title{Pain data}
-\format{A data frame with 22 rows and 2 variables}
+\format{
+A data frame with 22 rows and 2 variables
+}
 \usage{
 data(pain)
 }
@@ -29,12 +31,12 @@ Hauser, W., Bernardy, K, Uceyler, N., and Sommer, C. (2009).
 Treatment of fibromyalgia syndrome with antidepressants: a meta-analysis.
 \emph{JAMA.}
 \strong{301}(2): 198-209.
-\url{https://doi.org/10.1001/jama.2008.944}
+\doi{10.1001/jama.2008.944}
 
 Riley, R. D., Higgins, J. P. T, and Deeks, J. J. (2011).
 Interpretation of random effects meta-analyses.
 \emph{BMJ.}
 \strong{342}: d549.
-\url{https://doi.org/10.1136/bmj.d549}
+\doi{10.1136/bmj.d549}
 }
 \keyword{datasets}
